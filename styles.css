@@ -1,0 +1,143 @@
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 0;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+h1 {
+  font-size: 24px;
+  margin: 0;}
+
+/* Album cards */
+.album {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 200px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  overflow: hidden;
+  text-align: center;
+}
+
+.album:hover {
+  transform: scale(1.05);
+}
+
+.album img {
+  width: 100%;
+  border-bottom: 1px solid #e9e9e9;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+}
+
+.album-details {
+  padding: 15px;
+}
+
+.play-button {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  margin-top: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  text-decoration: none; /* removes underline */
+}
+
+/* --- Album specific themes --- */
+
+/* Blonde */
+.album-blonde:hover {
+  color: #006329;
+  background-color: #f1f1f1;
+}
+.album-blonde .play-button {
+  background-color: #d6d6d6;
+  color: #000000;
+}
+.album-blonde .play-button:hover {
+  background-color: #006329;
+  color: #ffffff;
+}
+
+/* Take Care */
+.album-takecare:hover {
+  color: #6a0dad;
+}
+.album-takecare .play-button {
+  background-color: #d6d6d6;
+  color: #333;
+}
+.album-takecare .play-button:hover {
+  background-color: #6a0dad;
+  color: #fff;
+}
+
+/* Long.Live.A$AP */
+.album-asap:hover {
+  color: #313131;
+}
+.album-asap .play-button {
+  background-color: #d6d6d6;
+  color: #444444;
+}
+.album-asap .play-button:hover {
+  background-color: #444444;
+  color: #fff;
+}
+
+/* Die Lit */
+.album-dielit:hover {
+  color: #313131;
+}
+.album-dielit .play-button {
+  background-color: #d6d6d6;
+  color: #444444;
+}
+.album-dielit .play-button:hover {
+  background-color: #444444;
+  color: #fff;
+}
+
+/* Wasteland */
+.album-wasteland:hover {
+  color: #a56161;
+}
+.album-wasteland .play-button {
+  background-color: #d6d6d6;
+  color: #444444;
+}
+.album-wasteland .play-button:hover {
+  background-color: #a56161;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 0.02px;
+  color:#000000
+}
